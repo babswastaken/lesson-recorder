@@ -1,0 +1,12 @@
+# All of these ship native win_arm64 wheels (or are pure Python) for Python 3.12.
+# faster-whisper / ctranslate2 / pywhispercpp have NO Windows ARM64 wheels, so
+# Whisper runs through sherpa-onnx (ONNX Runtime) instead.
+PySide6-Essentials>=6.8
+numpy>=2.0
+sounddevice>=0.5
+sherpa-onnx>=1.10
+anthropic>=1.0
+python-dotenv>=1.0
+
+# dev / tests
+pytest>=8
